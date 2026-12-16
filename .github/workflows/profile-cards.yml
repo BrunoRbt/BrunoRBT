@@ -17,7 +17,9 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
+      # Ação de terceiro presa a um commit fixo (o ramo "release" em 16/12/2026), porque ela recebe o token abaixo.
+      # Para atualizar: conferir o código novo e trocar o commit aqui.
+      - uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1
         env:
           # Com o secret SUMMARY_GITHUB_TOKEN (PAT) os números incluem repositórios privados;
           # sem ele, usa o token padrão e conta só o que é público.
